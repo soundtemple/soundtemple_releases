@@ -1,0 +1,19 @@
+{
+  "version": "1.46.1",
+  "notes": "v1.46.1 fixes imported playlists showing empty in djay Pro (Windows)",
+  "pub_date": "2026-12-09T22:53:46.905Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR3RrdG96c09MbnYwUjFTeGVqTHVsYkpzVk9KRS9UaDRIY2FwdzlUNWVkSjhqZm53MGV2NGJWMG9hdDVTcmRBYkNndS9HMnJrdWdqUngvWnNON2dpTngwRWZJMHkrTHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU1MzQ3CWZpbGU6dGFnYW1pXzEuNDYuMV91bml2ZXJzYWwuYXBwLnRhci5negpXM1VhdzJSbGtDQzlvR2huTFpBWG9DM1M1Z01NZjIrTnlTSUxEMjNsS3d3MVo1d3hEVjVaeE5tYm5jcGJRazMvVFp0T2xLYTEvQkhkcjlqM2ZNeHBEdz09Cg==",
+      "url": "https://github.com/soundtemple/soundtemple_releases/releases/download/tagami-v1.46.1/tagami_1.46.1_universal.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR3RrdG96c09MbnYwUjFTeGVqTHVsYkpzVk9KRS9UaDRIY2FwdzlUNWVkSjhqZm53MGV2NGJWMG9hdDVTcmRBYkNndS9HMnJrdWdqUngvWnNON2dpTngwRWZJMHkrTHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU1MzQ3CWZpbGU6dGFnYW1pXzEuNDYuMV91bml2ZXJzYWwuYXBwLnRhci5negpXM1VhdzJSbGtDQzlvR2huTFpBWG9DM1M1Z01NZjIrTnlTSUxEMjNsS3d3MVo1d3hEVjVaeE5tYm5jcGJRazMvVFp0T2xLYTEvQkhkcjlqM2ZNeHBEdz09Cg==",
+      "url": "https://github.com/soundtemple/soundtemple_releases/releases/download/tagami-v1.46.1/tagami_1.46.1_universal.app.tar.gz"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR3RrdG96c09Mbmc4eFdYVGY5SWdHcS9iTEpNNmpwYU0raFRiMCtOOXRrZms0bzZmQllWbGNJNVhjMEhNdVRxMm9DUHVhekJKT041ZWJNMUxWK0lLbkpyeUUrWmpxbkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU2MTg2CWZpbGU6dGFnYW1pXzEuNDYuMV94NjRfZW4tVVMubXNpCmNsTEJQY2FLbUNpTnhSZHA4ejRScWd2dXdUTG9XT0pGSERna1gvZlFueEpjVTFwN0xlbUtuWllJQXZOL00yUTZyc0RtcW90UnRTdmUrYUJ6dkIyckFnPT0K",
+      "url": "https://github.com/soundtemple/soundtemple_releases/releases/download/tagami-v1.46.1/tagami_1.46.1.msi"
+    }
+  }
+}
