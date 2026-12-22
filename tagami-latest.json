@@ -1,19 +1,19 @@
 {
-  "version": "1.46.1",
-  "notes": "v1.46.1 fixes imported playlists showing empty in djay Pro (Windows)",
-  "pub_date": "2026-12-09T22:53:46.905Z",
+  "version": "1.46.2",
+  "notes": "Duplicate finder",
+  "pub_date": "2026-12-22T05:22:22.474Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR3RrdG96c09MbnYwUjFTeGVqTHVsYkpzVk9KRS9UaDRIY2FwdzlUNWVkSjhqZm53MGV2NGJWMG9hdDVTcmRBYkNndS9HMnJrdWdqUngvWnNON2dpTngwRWZJMHkrTHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU1MzQ3CWZpbGU6dGFnYW1pXzEuNDYuMV91bml2ZXJzYWwuYXBwLnRhci5negpXM1VhdzJSbGtDQzlvR2huTFpBWG9DM1M1Z01NZjIrTnlTSUxEMjNsS3d3MVo1d3hEVjVaeE5tYm5jcGJRazMvVFp0T2xLYTEvQkhkcjlqM2ZNeHBEdz09Cg==",
-      "url": "https://github.com/soundtemple/soundtemple_releases/releases/download/tagami-v1.46.1/tagami_1.46.1_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR3RrdG96c09Mbm5Ca0R0RVRMSXVFK1RYb3RldW1YaG9KVkxleXJBdHN1TzdaeGJmWUVvS2JwR2c3RTlRS0U4bFdhMEs4VDFiM2tFeTlQTWxxTjZHN0gxTk1tdk5HSndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE0Mzg2CWZpbGU6dGFnYW1pXzEuNDYuMl91bml2ZXJzYWwuYXBwLnRhci5negpuY20vczZQRTR0Z1J6WldNM1NYS1dEY1N3NWxtemZVem1zWHRDQ1VwQVdBVCtCcWVBdGtqdDEvYnVxVkNvQ2NBa0dIOTB2NUlxK0pYenJRb2c3TVpBQT09Cg==",
+      "url": "https://github.com/soundtemple/soundtemple_releases/releases/download/tagami-v1.46.2/tagami_1.46.2_universal.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR3RrdG96c09MbnYwUjFTeGVqTHVsYkpzVk9KRS9UaDRIY2FwdzlUNWVkSjhqZm53MGV2NGJWMG9hdDVTcmRBYkNndS9HMnJrdWdqUngvWnNON2dpTngwRWZJMHkrTHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU1MzQ3CWZpbGU6dGFnYW1pXzEuNDYuMV91bml2ZXJzYWwuYXBwLnRhci5negpXM1VhdzJSbGtDQzlvR2huTFpBWG9DM1M1Z01NZjIrTnlTSUxEMjNsS3d3MVo1d3hEVjVaeE5tYm5jcGJRazMvVFp0T2xLYTEvQkhkcjlqM2ZNeHBEdz09Cg==",
-      "url": "https://github.com/soundtemple/soundtemple_releases/releases/download/tagami-v1.46.1/tagami_1.46.1_universal.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR3RrdG96c09Mbm5Ca0R0RVRMSXVFK1RYb3RldW1YaG9KVkxleXJBdHN1TzdaeGJmWUVvS2JwR2c3RTlRS0U4bFdhMEs4VDFiM2tFeTlQTWxxTjZHN0gxTk1tdk5HSndrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE0Mzg2CWZpbGU6dGFnYW1pXzEuNDYuMl91bml2ZXJzYWwuYXBwLnRhci5negpuY20vczZQRTR0Z1J6WldNM1NYS1dEY1N3NWxtemZVem1zWHRDQ1VwQVdBVCtCcWVBdGtqdDEvYnVxVkNvQ2NBa0dIOTB2NUlxK0pYenJRb2c3TVpBQT09Cg==",
+      "url": "https://github.com/soundtemple/soundtemple_releases/releases/download/tagami-v1.46.2/tagami_1.46.2_universal.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR3RrdG96c09Mbmc4eFdYVGY5SWdHcS9iTEpNNmpwYU0raFRiMCtOOXRrZms0bzZmQllWbGNJNVhjMEhNdVRxMm9DUHVhekJKT041ZWJNMUxWK0lLbkpyeUUrWmpxbkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU2MTg2CWZpbGU6dGFnYW1pXzEuNDYuMV94NjRfZW4tVVMubXNpCmNsTEJQY2FLbUNpTnhSZHA4ejRScWd2dXdUTG9XT0pGSERna1gvZlFueEpjVTFwN0xlbUtuWllJQXZOL00yUTZyc0RtcW90UnRTdmUrYUJ6dkIyckFnPT0K",
-      "url": "https://github.com/soundtemple/soundtemple_releases/releases/download/tagami-v1.46.1/tagami_1.46.1.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR3RrdG96c09Mbm9PUmVuMGJmWk04eEFYVnFHaHZ6clI0M1UvT1NGZEwvL0hrL2p6d1BtS3dDR3M0eFhVdllNUmx6ZGJIYjdzQWdDRlUxWFU4VEhWcHUxVUdkMlE0ZHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTE2NDAzCWZpbGU6dGFnYW1pXzEuNDYuMl94NjRfZW4tVVMubXNpCk9kQ3E3aU0rMXZSU3M4ZHFNNWZuTWxldUNPVVRldDMyam1sKzZMWHhSenRjbis1M0VlTC9GVDhjVFpyd1RiRWtHYVB1TTdkMzRDbFBEaVBaT1Zad0N3PT0K",
+      "url": "https://github.com/soundtemple/soundtemple_releases/releases/download/tagami-v1.46.2/tagami_1.46.2.msi"
     }
   }
 }
